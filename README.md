@@ -37,4 +37,5 @@ Python, log analysis (identity, cloud, endpoint, DNS and firewall), MITRE ATT&CK
 
 ## What I learned
 
-_Add two or three sentences in your own words._
+I Learnt that a cybersecurity analyst should not conclude that a suspicious alert is threat until proven otherwise with evidence.
+Also, I Learnt that not all action that raises an alarm is considered harmful, some might be red herring which might tend to distract a person from the main malicious attack. So in order to avoid being at a loss all alert to be thoroughly investigated with evidence before concluding such alert is malicious. 
